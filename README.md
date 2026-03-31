@@ -43,5 +43,3 @@ Troubleshooting :
     -STT fails? Check mic perms/internet.
     -API errors? Verify Groq key.
     -Full docs: See project notes or expand this README.
-
-Enjoy chatting with Chitti! 😎 If issues, check console logs.
